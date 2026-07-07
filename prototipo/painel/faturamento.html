@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Faturamento — Painel de Gestão</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>Painel de Gestão</strong> · Faturamento</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="panel">
+  <aside class="sidebar">
+    <div class="logo">[ LOGO ]<span>Condomínio Jardim das Palmeiras</span></div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="estacoes.html">Estações</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="usuarios.html">Usuários</a>
+      <a href="tarifas.html">Tarifas</a>
+      <a href="balanceamento.html">Balanceamento</a>
+      <a href="relatorios.html">Relatórios</a>
+      <a class="active" href="faturamento.html">Faturamento</a>
+      <a href="alertas.html">Alertas</a>
+    </nav>
+    <a class="logout" href="login.html">Sair →</a>
+  </aside>
+
+  <main class="main">
+    <header class="row between">
+      <div>
+        <h1>Faturamento</h1>
+        <p class="muted">Geração de cobranças por unidade/mês e acompanhamento de pagamentos</p>
+      </div>
+      <span class="btn">Gerar faturas de Junho/2026</span>
+    </header>
+
+    <div class="grid cols-4" style="margin-bottom:14px">
+      <div class="card"><p class="muted">Faturado (Junho)</p><p class="big-number">R$ 2.394,60</p></div>
+      <div class="card"><p class="muted">Pago</p><p class="big-number" style="color:var(--ok)">R$ 1.562,86</p></div>
+      <div class="card"><p class="muted">Em aberto</p><p class="big-number" style="color:var(--warn)">R$ 573,43</p></div>
+      <div class="card"><p class="muted">Vencidas</p><p class="big-number" style="color:var(--error)">R$ 258,31</p></div>
+    </div>
+
+    <div class="card">
+      <h2>Faturas — Junho/2026</h2>
+      <table>
+        <tr><th>Fatura</th><th>Unidade</th><th>Energia</th><th>Valor</th><th>Vencimento</th><th>Forma</th><th>Status</th></tr>
+        <tr><td>#2026-06-018</td><td>Apto 701</td><td>412,8 kWh</td><td>R$ 536,64</td><td>10/07</td><td>PIX</td><td><span class="badge ok">Paga</span></td></tr>
+        <tr><td>#2026-06-019</td><td>Apto 302</td><td>316,5 kWh</td><td>R$ 411,45</td><td>10/07</td><td>PIX</td><td><span class="badge ok">Paga</span></td></tr>
+        <tr><td>#2026-06-020</td><td>Apto 105</td><td>274,2 kWh</td><td>R$ 356,46</td><td>10/07</td><td>Cartão</td><td><span class="badge warn">Em aberto</span></td></tr>
+        <tr><td>#2026-06-021</td><td>Apto 204</td><td>198,7 kWh</td><td>R$ 258,31</td><td>30/06</td><td>PIX</td><td><span class="badge error">Vencida</span></td></tr>
+        <tr><td>#2026-06-022</td><td>Apto 903</td><td>145,0 kWh</td><td>R$ 188,50</td><td>10/07</td><td>PIX</td><td><span class="badge warn">Em aberto</span></td></tr>
+      </table>
+      <p class="muted" style="font-size:12px;margin-top:10px">Integração com gateway de pagamento (PIX / cartão) prevista para a Fase 09. Alternativa para condomínios: exportar rateio para o boleto condominial.</p>
+    </div>
+  </main>
+</div>
+</body>
+</html>

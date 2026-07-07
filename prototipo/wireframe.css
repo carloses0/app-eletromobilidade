@@ -1,0 +1,239 @@
+/* Wireframe — Plataforma de Eletromobilidade (Fase 01)
+   Linguagem visual low-fidelity: tons de cinza + verde apenas para status. */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #f5f5f5;
+  --surface: #ffffff;
+  --border: #d4d4d4;
+  --text: #404040;
+  --text-muted: #8a8a8a;
+  --dark: #262626;
+  --ok: #16a34a;
+  --info: #2563eb;
+  --warn: #d97706;
+  --error: #dc2626;
+}
+
+body {
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+a { color: inherit; text-decoration: none; }
+h1 { font-size: 22px; } h2 { font-size: 17px; } h3 { font-size: 14px; }
+
+/* ---------- Barra de contexto do protótipo ---------- */
+.proto-bar {
+  background: var(--dark);
+  color: #d4d4d4;
+  font-size: 12px;
+  padding: 6px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.proto-bar a { text-decoration: underline; }
+.proto-bar strong { color: #fff; font-weight: 600; }
+
+/* ---------- Placeholder ---------- */
+.ph {
+  background: repeating-linear-gradient(45deg, #ececec, #ececec 8px, #e0e0e0 8px, #e0e0e0 16px);
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* ---------- Badges de status ---------- */
+.badge {
+  display: inline-block;
+  padding: 1px 10px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: #efefef;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.badge.ok    { background: #e8f7ee; border-color: var(--ok);    color: var(--ok); }
+.badge.info  { background: #e9effd; border-color: var(--info);  color: var(--info); }
+.badge.warn  { background: #fdf3e7; border-color: var(--warn);  color: var(--warn); }
+.badge.error { background: #fdeaea; border-color: var(--error); color: var(--error); }
+
+/* ---------- Componentes básicos ---------- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+}
+.card h2 { margin-bottom: 10px; }
+.muted { color: var(--text-muted); }
+.big-number { font-size: 26px; font-weight: 700; color: var(--dark); }
+
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 1px solid var(--dark);
+  border-radius: 6px;
+  background: var(--dark);
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  text-align: center;
+}
+.btn.secondary { background: var(--surface); color: var(--text); border-color: var(--border); }
+.btn.full { display: block; width: 100%; }
+
+table { width: 100%; border-collapse: collapse; background: var(--surface); }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid #e8e8e8; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-muted); }
+tr:last-child td { border-bottom: none; }
+
+.field { margin-bottom: 14px; }
+.field label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 4px; color: var(--text-muted); }
+.field input, .field select, .field textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  font-size: 14px;
+  color: var(--text);
+  font-family: inherit;
+}
+
+.grid { display: grid; gap: 14px; }
+.cols-2 { grid-template-columns: 1fr 1fr; }
+.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.cols-4 { grid-template-columns: repeat(4, 1fr); }
+.row { display: flex; align-items: center; gap: 10px; }
+.row.between { justify-content: space-between; }
+.stack > * + * { margin-top: 14px; }
+
+/* ---------- Layout do painel (desktop) ---------- */
+.panel { display: flex; min-height: calc(100vh - 30px); }
+
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  background: var(--dark);
+  color: #d4d4d4;
+  padding: 18px 0;
+}
+.sidebar .logo {
+  padding: 0 18px 16px;
+  font-weight: 700;
+  color: #fff;
+  border-bottom: 1px solid #404040;
+  margin-bottom: 12px;
+}
+.sidebar .logo span { display: block; font-size: 11px; font-weight: 400; color: #8a8a8a; }
+.sidebar nav a {
+  display: block;
+  padding: 9px 18px;
+  font-size: 13px;
+  border-left: 3px solid transparent;
+}
+.sidebar nav a:hover { background: #333; color: #fff; }
+.sidebar nav a.active { background: #333; color: #fff; border-left-color: #fff; font-weight: 600; }
+.sidebar .logout { margin-top: 24px; padding: 9px 18px; font-size: 12px; color: #8a8a8a; display: block; }
+
+.main { flex: 1; padding: 22px 26px; max-width: 1200px; }
+.main > header { margin-bottom: 18px; }
+.main > header .crumb { font-size: 12px; color: var(--text-muted); margin-bottom: 2px; }
+
+/* ---------- Moldura do app mobile ---------- */
+.phone-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 24px 0 48px;
+}
+.phone {
+  width: 375px;
+  min-height: 720px;
+  background: var(--surface);
+  border: 10px solid var(--dark);
+  border-radius: 34px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.phone .statusbar {
+  height: 28px;
+  background: #efefef;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.phone .app-header {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.phone .app-header h1 { font-size: 16px; }
+.phone .app-header .back { font-size: 13px; color: var(--text-muted); }
+.phone .app-body { flex: 1; padding: 16px; overflow-y: auto; background: var(--bg); }
+.phone .app-body.flush { padding: 0; }
+
+.tabbar {
+  display: flex;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+.tabbar a {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0 12px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.tabbar a .ico { display: block; font-size: 17px; }
+.tabbar a.active { color: var(--dark); font-weight: 700; }
+
+.list-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+/* ---------- Página de apresentação ---------- */
+.landing { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+.landing .modules { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 28px; }
+.landing .module-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 22px;
+  display: block;
+}
+.landing .module-card:hover { border-color: var(--dark); }
+.landing .module-card h2 { margin-bottom: 6px; }
+.landing ul { margin: 14px 0 0 18px; color: var(--text-muted); font-size: 13px; }

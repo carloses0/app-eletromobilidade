@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Relatórios — Painel de Gestão</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>Painel de Gestão</strong> · Relatórios</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="panel">
+  <aside class="sidebar">
+    <div class="logo">[ LOGO ]<span>Condomínio Jardim das Palmeiras</span></div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="estacoes.html">Estações</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="usuarios.html">Usuários</a>
+      <a href="tarifas.html">Tarifas</a>
+      <a href="balanceamento.html">Balanceamento</a>
+      <a class="active" href="relatorios.html">Relatórios</a>
+      <a href="faturamento.html">Faturamento</a>
+      <a href="alertas.html">Alertas</a>
+    </nav>
+    <a class="logout" href="login.html">Sair →</a>
+  </aside>
+
+  <main class="main">
+    <header class="row between">
+      <div>
+        <h1>Relatórios de consumo</h1>
+        <p class="muted">Consumo por unidade, usuário e estação</p>
+      </div>
+      <div class="row">
+        <span class="btn secondary">Exportar CSV</span>
+        <span class="btn secondary">Exportar PDF</span>
+      </div>
+    </header>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="row">
+        <div class="field" style="margin:0"><label>Período</label><select><option>Junho/2026</option><option>Maio/2026</option><option>Personalizado...</option></select></div>
+        <div class="field" style="margin:0"><label>Agrupar por</label><select><option>Unidade</option><option>Usuário</option><option>Estação</option></select></div>
+        <div class="field" style="margin:0;align-self:flex-end"><span class="btn secondary">Aplicar filtros</span></div>
+      </div>
+    </div>
+
+    <div class="grid cols-3" style="margin-bottom:14px">
+      <div class="card"><p class="muted">Consumo total no período</p><p class="big-number">1.842 kWh</p></div>
+      <div class="card"><p class="muted">Total a ratear</p><p class="big-number">R$ 2.394,60</p></div>
+      <div class="card"><p class="muted">Sessões</p><p class="big-number">187</p></div>
+    </div>
+
+    <div class="card">
+      <h2>Consumo por unidade — Junho/2026</h2>
+      <table>
+        <tr><th>Unidade</th><th>Usuário(s)</th><th>Sessões</th><th>Energia</th><th>Valor a ratear</th></tr>
+        <tr><td>Apto 701</td><td>João Pereira</td><td>28</td><td>412,8 kWh</td><td>R$ 536,64</td></tr>
+        <tr><td>Apto 302</td><td>Marina Souza</td><td>22</td><td>316,5 kWh</td><td>R$ 411,45</td></tr>
+        <tr><td>Apto 105</td><td>Carlos Lima</td><td>19</td><td>274,2 kWh</td><td>R$ 356,46</td></tr>
+        <tr><td>Apto 204</td><td>Ana Castro</td><td>15</td><td>198,7 kWh</td><td>R$ 258,31</td></tr>
+        <tr><td>Visitantes</td><td>—</td><td>31</td><td>240,1 kWh</td><td>R$ 480,20</td></tr>
+      </table>
+    </div>
+
+    <div class="grid cols-2" style="margin-top:14px">
+      <div class="card">
+        <h2>Consumo por estação</h2>
+        <div class="ph" style="height:160px">[ GRÁFICO DE BARRAS — kWh por estação ]</div>
+      </div>
+      <div class="card">
+        <h2>Evolução mensal</h2>
+        <div class="ph" style="height:160px">[ GRÁFICO DE LINHA — kWh por mês ]</div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

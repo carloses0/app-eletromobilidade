@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Nova Estação — Painel de Gestão</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>Painel de Gestão</strong> · Estações · Nova estação</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="panel">
+  <aside class="sidebar">
+    <div class="logo">[ LOGO ]<span>Condomínio Jardim das Palmeiras</span></div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a class="active" href="estacoes.html">Estações</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="usuarios.html">Usuários</a>
+      <a href="tarifas.html">Tarifas</a>
+      <a href="balanceamento.html">Balanceamento</a>
+      <a href="relatorios.html">Relatórios</a>
+      <a href="faturamento.html">Faturamento</a>
+      <a href="alertas.html">Alertas</a>
+    </nav>
+    <a class="logout" href="login.html">Sair →</a>
+  </aside>
+
+  <main class="main" style="max-width:760px">
+    <header>
+      <p class="crumb"><a style="text-decoration:underline" href="estacoes.html">Estações</a> / Nova estação</p>
+      <h1>Cadastrar nova estação</h1>
+      <p class="muted">A estação se conecta à plataforma via OCPP 1.6J usando o código gerado no cadastro.</p>
+    </header>
+
+    <div class="card stack">
+      <div>
+        <h2>Identificação</h2>
+        <div class="grid cols-2" style="margin-top:10px">
+          <div class="field"><label>Nome / Local</label><input placeholder="Ex.: Garagem A · Vaga 21"></div>
+          <div class="field"><label>Código OCPP (ChargePoint ID)</label><input placeholder="gerado automaticamente" disabled></div>
+        </div>
+      </div>
+
+      <div>
+        <h2>Especificações</h2>
+        <div class="grid cols-3" style="margin-top:10px">
+          <div class="field"><label>Tipo de conector</label><select><option>Tipo 2 (Mennekes)</option><option>CCS2</option><option>CHAdeMO</option></select></div>
+          <div class="field"><label>Potência máxima (kW)</label><input placeholder="22"></div>
+          <div class="field"><label>Fabricante / Modelo</label><input placeholder="Ex.: WallCharge Pro 22"></div>
+        </div>
+      </div>
+
+      <div>
+        <h2>Operação</h2>
+        <div class="grid cols-2" style="margin-top:10px">
+          <div class="field"><label>Tarifa</label><select><option>Padrão — R$ 1,30/kWh</option><option>Visitantes — R$ 2,00/kWh</option><option>Por tempo — R$ 15,00/h</option></select></div>
+          <div class="field"><label>Grupo de balanceamento</label><select><option>Grupo principal (limite 60 kW)</option><option>Sem balanceamento</option></select></div>
+        </div>
+        <div class="field"><label>Observações</label><textarea rows="3" placeholder="Informações de instalação, disjuntor, fase..."></textarea></div>
+      </div>
+
+      <div class="row" style="justify-content:flex-end">
+        <a class="btn secondary" href="estacoes.html">Cancelar</a>
+        <a class="btn" href="estacoes.html">Salvar estação</a>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

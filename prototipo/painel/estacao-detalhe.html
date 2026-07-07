@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Detalhe da Estação — Painel de Gestão</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>Painel de Gestão</strong> · Estações · EST-01</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="panel">
+  <aside class="sidebar">
+    <div class="logo">[ LOGO ]<span>Condomínio Jardim das Palmeiras</span></div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a class="active" href="estacoes.html">Estações</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="usuarios.html">Usuários</a>
+      <a href="tarifas.html">Tarifas</a>
+      <a href="balanceamento.html">Balanceamento</a>
+      <a href="relatorios.html">Relatórios</a>
+      <a href="faturamento.html">Faturamento</a>
+      <a href="alertas.html">Alertas</a>
+    </nav>
+    <a class="logout" href="login.html">Sair →</a>
+  </aside>
+
+  <main class="main">
+    <header class="row between">
+      <div>
+        <p class="crumb"><a style="text-decoration:underline" href="estacoes.html">Estações</a> / EST-01</p>
+        <h1>EST-01 · Garagem A, Vaga 12</h1>
+      </div>
+      <div class="row">
+        <span class="btn secondary">Editar</span>
+        <span class="btn secondary" style="color:var(--error);border-color:var(--error)">Reiniciar (OCPP)</span>
+      </div>
+    </header>
+
+    <div class="grid cols-3">
+      <div class="card"><p class="muted">Status</p><p style="margin-top:6px"><span class="badge info">Carregando</span></p><p class="muted" style="font-size:12px;margin-top:6px">Sessão iniciada às 14:02</p></div>
+      <div class="card"><p class="muted">Potência atual</p><p class="big-number">14,2 kW</p><p class="muted" style="font-size:12px">limite dinâmico: 16 kW (balanceamento)</p></div>
+      <div class="card"><p class="muted">Energia na sessão</p><p class="big-number">8,4 kWh</p><p class="muted" style="font-size:12px">R$ 10,92 até agora</p></div>
+    </div>
+
+    <div class="grid cols-2" style="margin-top:14px">
+      <div class="card">
+        <h2>Dados da estação</h2>
+        <table>
+          <tr><td class="muted">Código OCPP (ChargePoint ID)</td><td>CP-JP-001</td></tr>
+          <tr><td class="muted">Modelo / Fabricante</td><td>WallCharge Pro 22 · [Fabricante]</td></tr>
+          <tr><td class="muted">Conector</td><td>Tipo 2 (Mennekes)</td></tr>
+          <tr><td class="muted">Potência máxima</td><td>22 kW</td></tr>
+          <tr><td class="muted">Tarifa aplicada</td><td><a style="text-decoration:underline" href="tarifas.html">Padrão — R$ 1,30/kWh</a></td></tr>
+          <tr><td class="muted">Protocolo</td><td>OCPP 1.6J</td></tr>
+          <tr><td class="muted">QR Code</td><td><div class="ph" style="height:70px;width:70px">[ QR ]</div></td></tr>
+        </table>
+      </div>
+
+      <div class="stack">
+        <div class="card">
+          <h2>Sessão em andamento</h2>
+          <table>
+            <tr><td class="muted">Usuário</td><td>Marina Souza · Apto 302</td></tr>
+            <tr><td class="muted">Início</td><td>Hoje, 14:02</td></tr>
+            <tr><td class="muted">Duração</td><td>38 min</td></tr>
+            <tr><td class="muted">Energia / Valor</td><td>8,4 kWh · R$ 10,92</td></tr>
+          </table>
+          <p style="margin-top:10px"><span class="btn secondary">Encerrar sessão remotamente</span></p>
+        </div>
+        <div class="card">
+          <h2>Histórico de eventos (OCPP)</h2>
+          <table>
+            <tr><td class="muted">14:02</td><td>StartTransaction · idTag 302-MS</td></tr>
+            <tr><td class="muted">14:00</td><td>StatusNotification · Preparing</td></tr>
+            <tr><td class="muted">08:12</td><td>BootNotification · Accepted</td></tr>
+            <tr><td class="muted">08:12</td><td>Heartbeat OK</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h2>Consumo desta estação — últimos 30 dias</h2>
+      <div class="ph" style="height:140px">[ GRÁFICO DE LINHA — kWh/dia ]</div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

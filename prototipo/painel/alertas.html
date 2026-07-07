@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Alertas — Painel de Gestão</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>Painel de Gestão</strong> · Alertas</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="panel">
+  <aside class="sidebar">
+    <div class="logo">[ LOGO ]<span>Condomínio Jardim das Palmeiras</span></div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="estacoes.html">Estações</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="usuarios.html">Usuários</a>
+      <a href="tarifas.html">Tarifas</a>
+      <a href="balanceamento.html">Balanceamento</a>
+      <a href="relatorios.html">Relatórios</a>
+      <a href="faturamento.html">Faturamento</a>
+      <a class="active" href="alertas.html">Alertas</a>
+    </nav>
+    <a class="logout" href="login.html">Sair →</a>
+  </aside>
+
+  <main class="main">
+    <header class="row between">
+      <div>
+        <h1>Alertas e manutenção</h1>
+        <p class="muted">Falhas de estação, perda de comunicação e avisos operacionais</p>
+      </div>
+      <div class="field" style="margin:0"><select><option>Todos</option><option>Abertos</option><option>Resolvidos</option></select></div>
+    </header>
+
+    <div class="card">
+      <table>
+        <tr><th>Quando</th><th>Severidade</th><th>Estação</th><th>Alerta</th><th>Status</th><th></th></tr>
+        <tr><td>Hoje 13:48</td><td><span class="badge error">Crítico</span></td><td><a style="text-decoration:underline" href="estacao-detalhe.html">EST-05</a></td><td>Falha no conector (código OCPP: ConnectorLockFailure)</td><td><span class="badge warn">Aberto</span></td><td><a class="muted" style="text-decoration:underline" href="#">resolver</a></td></tr>
+        <tr><td>Hoje 11:03</td><td><span class="badge warn">Atenção</span></td><td><a style="text-decoration:underline" href="estacao-detalhe.html">EST-06</a></td><td>Sem comunicação há mais de 1 hora (heartbeat perdido)</td><td><span class="badge warn">Aberto</span></td><td><a class="muted" style="text-decoration:underline" href="#">resolver</a></td></tr>
+        <tr><td>Ontem 19:22</td><td><span class="badge warn">Atenção</span></td><td>Grupo principal</td><td>Demanda atingiu 95% do limite da instalação (57 kW / 60 kW)</td><td><span class="badge ok">Resolvido</span></td><td class="muted">auto</td></tr>
+        <tr><td>Ontem 08:40</td><td><span class="badge">Info</span></td><td><a style="text-decoration:underline" href="estacao-detalhe.html">EST-01</a></td><td>Firmware atualizado com sucesso (v2.3.1)</td><td><span class="badge ok">Resolvido</span></td><td class="muted">—</td></tr>
+        <tr><td>28/06 15:10</td><td><span class="badge error">Crítico</span></td><td><a style="text-decoration:underline" href="estacao-detalhe.html">EST-03</a></td><td>Sessão interrompida inesperadamente (PowerLoss)</td><td><span class="badge ok">Resolvido</span></td><td class="muted">—</td></tr>
+      </table>
+    </div>
+
+    <div class="card" style="margin-top:14px;max-width:720px">
+      <h2>Notificações de manutenção</h2>
+      <p class="muted" style="margin-top:6px;font-size:13px">Configuração de quem recebe cada tipo de alerta (e-mail / push).</p>
+      <table style="margin-top:8px">
+        <tr><th>Tipo de alerta</th><th>Destinatários</th><th>Canal</th></tr>
+        <tr><td>Falha crítica de estação</td><td>Gestor + suporte técnico</td><td>E-mail + push imediato</td></tr>
+        <tr><td>Perda de comunicação</td><td>Gestor</td><td>E-mail após 1 h</td></tr>
+        <tr><td>Limite de demanda atingido</td><td>Gestor</td><td>Push imediato</td></tr>
+      </table>
+    </div>
+  </main>
+</div>
+</body>
+</html>

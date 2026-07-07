@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Usuários — Painel de Gestão</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>Painel de Gestão</strong> · Usuários</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="panel">
+  <aside class="sidebar">
+    <div class="logo">[ LOGO ]<span>Condomínio Jardim das Palmeiras</span></div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="estacoes.html">Estações</a>
+      <a href="clientes.html">Clientes</a>
+      <a class="active" href="usuarios.html">Usuários</a>
+      <a href="tarifas.html">Tarifas</a>
+      <a href="balanceamento.html">Balanceamento</a>
+      <a href="relatorios.html">Relatórios</a>
+      <a href="faturamento.html">Faturamento</a>
+      <a href="alertas.html">Alertas</a>
+    </nav>
+    <a class="logout" href="login.html">Sair →</a>
+  </aside>
+
+  <main class="main">
+    <header class="row between">
+      <div>
+        <h1>Usuários autorizados</h1>
+        <p class="muted">Moradores/motoristas autorizados a usar as estações deste cliente</p>
+      </div>
+      <span class="btn">+ Convidar usuário</span>
+    </header>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="row">
+        <div class="field" style="flex:1;margin:0"><input placeholder="Buscar por nome, unidade ou e-mail..."></div>
+        <div class="field" style="margin:0"><select><option>Papel: todos</option><option>Gestor</option><option>Motorista</option></select></div>
+        <div class="field" style="margin:0"><select><option>Status: todos</option><option>Ativo</option><option>Convite pendente</option><option>Bloqueado</option></select></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <table>
+        <tr><th>Nome</th><th>Unidade</th><th>E-mail</th><th>Papel</th><th>Status</th><th>Consumo (mês)</th><th></th></tr>
+        <tr><td>Marina Souza</td><td>Apto 302</td><td>marina@email.com</td><td>Motorista</td><td><span class="badge ok">Ativo</span></td><td>64,2 kWh</td><td><a class="muted" style="text-decoration:underline" href="#">editar</a></td></tr>
+        <tr><td>Carlos Lima</td><td>Apto 105</td><td>carlos@email.com</td><td>Motorista</td><td><span class="badge ok">Ativo</span></td><td>48,9 kWh</td><td><a class="muted" style="text-decoration:underline" href="#">editar</a></td></tr>
+        <tr><td>João Pereira</td><td>Apto 701</td><td>joao@email.com</td><td>Motorista</td><td><span class="badge ok">Ativo</span></td><td>102,4 kWh</td><td><a class="muted" style="text-decoration:underline" href="#">editar</a></td></tr>
+        <tr><td>Ana Castro</td><td>Apto 204</td><td>ana@email.com</td><td>Motorista</td><td><span class="badge ok">Ativo</span></td><td>35,0 kWh</td><td><a class="muted" style="text-decoration:underline" href="#">editar</a></td></tr>
+        <tr><td>Roberto Dias (síndico)</td><td>—</td><td>sindico@jp.com.br</td><td>Gestor</td><td><span class="badge ok">Ativo</span></td><td>—</td><td><a class="muted" style="text-decoration:underline" href="#">editar</a></td></tr>
+        <tr><td>Fernanda Rocha</td><td>Apto 903</td><td>fernanda@email.com</td><td>Motorista</td><td><span class="badge warn">Convite pendente</span></td><td>—</td><td><a class="muted" style="text-decoration:underline" href="#">reenviar</a></td></tr>
+      </table>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h2>Convidar usuário</h2>
+      <div class="grid cols-3" style="margin-top:10px">
+        <div class="field"><label>Nome</label><input placeholder="Nome completo"></div>
+        <div class="field"><label>E-mail</label><input placeholder="usuario@email.com"></div>
+        <div class="field"><label>Unidade / Identificação</label><input placeholder="Ex.: Apto 302"></div>
+      </div>
+      <div class="row" style="justify-content:flex-end"><span class="btn">Enviar convite</span></div>
+      <p class="muted" style="font-size:12px;margin-top:8px">O usuário recebe um e-mail para criar a conta no app mobile e é vinculado automaticamente a este cliente.</p>
+    </div>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Sessão de Recarga — App Mobile</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>App Mobile</strong> · Sessão em tempo real</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="phone-wrap">
+  <div class="phone">
+    <div class="statusbar"><span>9:41</span><span>▮▮▮ 100%</span></div>
+    <div class="app-header"><span style="width:44px"></span><h1>Recarga em andamento</h1><span style="width:44px"></span></div>
+    <div class="app-body">
+      <div style="text-align:center;margin:8px 0 18px">
+        <span class="badge info">● Carregando · EST-02</span>
+        <div style="width:170px;height:170px;border-radius:50%;border:10px solid var(--ok);margin:18px auto;display:flex;flex-direction:column;align-items:center;justify-content:center">
+          <p class="big-number" style="font-size:34px">8,4</p>
+          <p class="muted">kWh</p>
+        </div>
+        <p class="muted" style="font-size:12px">atualizado em tempo real</p>
+      </div>
+
+      <div class="grid cols-3" style="gap:8px">
+        <div class="card" style="padding:10px;text-align:center"><p class="muted" style="font-size:11px">Potência</p><p style="font-weight:700">14,2 kW</p></div>
+        <div class="card" style="padding:10px;text-align:center"><p class="muted" style="font-size:11px">Duração</p><p style="font-weight:700">38 min</p></div>
+        <div class="card" style="padding:10px;text-align:center"><p class="muted" style="font-size:11px">Valor</p><p style="font-weight:700">R$ 10,92</p></div>
+      </div>
+
+      <div class="card" style="margin-top:12px;padding:12px">
+        <div class="row between"><p class="muted" style="font-size:12px">Tarifa</p><p style="font-size:12px;font-weight:600">R$ 1,30/kWh</p></div>
+        <div class="row between"><p class="muted" style="font-size:12px">Início</p><p style="font-size:12px;font-weight:600">Hoje, 14:02</p></div>
+        <div class="row between"><p class="muted" style="font-size:12px">Estação</p><p style="font-size:12px;font-weight:600">Garagem A · Vaga 13</p></div>
+      </div>
+
+      <a class="btn full" href="historico.html" style="margin-top:16px;background:var(--error);border-color:var(--error)">Encerrar recarga</a>
+      <p class="muted" style="font-size:11px;text-align:center;margin-top:10px">Você receberá uma notificação quando a recarga terminar.</p>
+    </div>
+    <div class="tabbar">
+      <a href="mapa.html"><span class="ico">🗺</span>Mapa</a>
+      <a href="historico.html"><span class="ico">🕘</span>Histórico</a>
+      <a href="notificacoes.html"><span class="ico">🔔</span>Notificações</a>
+      <a href="perfil.html"><span class="ico">👤</span>Perfil</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>

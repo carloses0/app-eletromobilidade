@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Estações — Painel de Gestão</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>Painel de Gestão</strong> · Estações</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="panel">
+  <aside class="sidebar">
+    <div class="logo">[ LOGO ]<span>Condomínio Jardim das Palmeiras</span></div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a class="active" href="estacoes.html">Estações</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="usuarios.html">Usuários</a>
+      <a href="tarifas.html">Tarifas</a>
+      <a href="balanceamento.html">Balanceamento</a>
+      <a href="relatorios.html">Relatórios</a>
+      <a href="faturamento.html">Faturamento</a>
+      <a href="alertas.html">Alertas</a>
+    </nav>
+    <a class="logout" href="login.html">Sair →</a>
+  </aside>
+
+  <main class="main">
+    <header class="row between">
+      <div>
+        <h1>Estações de recarga</h1>
+        <p class="muted">8 estações cadastradas neste cliente</p>
+      </div>
+      <a class="btn" href="estacao-nova.html">+ Nova estação</a>
+    </header>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="row">
+        <div class="field" style="flex:1;margin:0"><input placeholder="Buscar por nome ou código..."></div>
+        <div class="field" style="margin:0"><select><option>Status: todos</option><option>Disponível</option><option>Carregando</option><option>Offline</option><option>Falha</option></select></div>
+        <div class="field" style="margin:0"><select><option>Local: todos</option><option>Garagem A</option><option>Garagem B</option><option>Visitantes</option></select></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <table>
+        <tr><th>Código</th><th>Nome / Local</th><th>Conector</th><th>Potência máx.</th><th>Status</th><th>Última comunicação</th><th></th></tr>
+        <tr><td>EST-01</td><td>Garagem A · Vaga 12</td><td>Tipo 2</td><td>22 kW</td><td><span class="badge info">Carregando</span></td><td>agora</td><td><a style="text-decoration:underline" href="estacao-detalhe.html">detalhe →</a></td></tr>
+        <tr><td>EST-02</td><td>Garagem A · Vaga 13</td><td>Tipo 2</td><td>22 kW</td><td><span class="badge ok">Disponível</span></td><td>agora</td><td><a style="text-decoration:underline" href="estacao-detalhe.html">detalhe →</a></td></tr>
+        <tr><td>EST-03</td><td>Garagem B · Vaga 04</td><td>Tipo 2</td><td>22 kW</td><td><span class="badge info">Carregando</span></td><td>agora</td><td><a style="text-decoration:underline" href="estacao-detalhe.html">detalhe →</a></td></tr>
+        <tr><td>EST-04</td><td>Garagem B · Vaga 05</td><td>Tipo 2</td><td>11 kW</td><td><span class="badge info">Carregando</span></td><td>agora</td><td><a style="text-decoration:underline" href="estacao-detalhe.html">detalhe →</a></td></tr>
+        <tr><td>EST-05</td><td>Visitantes · Vaga V1</td><td>CCS2</td><td>50 kW</td><td><span class="badge error">Falha</span></td><td>há 22 min</td><td><a style="text-decoration:underline" href="estacao-detalhe.html">detalhe →</a></td></tr>
+        <tr><td>EST-06</td><td>Visitantes · Vaga V2</td><td>Tipo 2</td><td>22 kW</td><td><span class="badge">Offline</span></td><td>há 3 h</td><td><a style="text-decoration:underline" href="estacao-detalhe.html">detalhe →</a></td></tr>
+        <tr><td>EST-07</td><td>Garagem A · Vaga 20</td><td>Tipo 2</td><td>22 kW</td><td><span class="badge ok">Disponível</span></td><td>agora</td><td><a style="text-decoration:underline" href="estacao-detalhe.html">detalhe →</a></td></tr>
+        <tr><td>EST-08</td><td>Garagem B · Vaga 11</td><td>Tipo 2</td><td>22 kW</td><td><span class="badge ok">Disponível</span></td><td>agora</td><td><a style="text-decoration:underline" href="estacao-detalhe.html">detalhe →</a></td></tr>
+      </table>
+    </div>
+  </main>
+</div>
+</body>
+</html>

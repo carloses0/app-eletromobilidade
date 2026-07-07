@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Mapa — App Mobile</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>App Mobile</strong> · Mapa de estações</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="phone-wrap">
+  <div class="phone">
+    <div class="statusbar"><span>9:41</span><span>▮▮▮ 100%</span></div>
+    <div class="app-body flush" style="display:flex;flex-direction:column">
+      <div style="padding:12px 16px;background:var(--surface);border-bottom:1px solid var(--border)">
+        <div class="field" style="margin:0"><input placeholder="🔍 Buscar endereço ou estação..."></div>
+      </div>
+
+      <div class="ph" style="flex:1;border-radius:0;border:none;position:relative">
+        [ MAPA — estações próximas ]
+        <a href="estacao.html" style="position:absolute;top:24%;left:30%"><span class="badge ok">📍 2 livres</span></a>
+        <a href="estacao.html" style="position:absolute;top:48%;left:60%"><span class="badge info">📍 em uso</span></a>
+        <a href="estacao.html" style="position:absolute;top:66%;left:22%"><span class="badge">📍 offline</span></a>
+      </div>
+
+      <div style="padding:12px 16px;background:var(--surface);border-top:1px solid var(--border)">
+        <p class="muted" style="font-size:11px;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:8px">Mais próxima</p>
+        <a class="list-item" href="estacao.html" style="margin:0">
+          <div>
+            <p style="font-weight:600">Cond. Jardim das Palmeiras · EST-02</p>
+            <p class="muted" style="font-size:12px">350 m · Tipo 2 · 22 kW · R$ 1,30/kWh</p>
+          </div>
+          <span class="badge ok">Disponível</span>
+        </a>
+      </div>
+    </div>
+    <div class="tabbar">
+      <a class="active" href="mapa.html"><span class="ico">🗺</span>Mapa</a>
+      <a href="historico.html"><span class="ico">🕘</span>Histórico</a>
+      <a href="notificacoes.html"><span class="ico">🔔</span>Notificações</a>
+      <a href="perfil.html"><span class="ico">👤</span>Perfil</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>

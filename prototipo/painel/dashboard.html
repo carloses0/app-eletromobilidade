@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard — Painel de Gestão</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>Painel de Gestão</strong> · Dashboard</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="panel">
+  <aside class="sidebar">
+    <div class="logo">[ LOGO ]<span>Condomínio Jardim das Palmeiras</span></div>
+    <nav>
+      <a class="active" href="dashboard.html">Dashboard</a>
+      <a href="estacoes.html">Estações</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="usuarios.html">Usuários</a>
+      <a href="tarifas.html">Tarifas</a>
+      <a href="balanceamento.html">Balanceamento</a>
+      <a href="relatorios.html">Relatórios</a>
+      <a href="faturamento.html">Faturamento</a>
+      <a href="alertas.html">Alertas</a>
+    </nav>
+    <a class="logout" href="login.html">Sair →</a>
+  </aside>
+
+  <main class="main">
+    <header class="row between">
+      <div>
+        <h1>Dashboard</h1>
+        <p class="muted">Visão geral em tempo real · atualizado agora</p>
+      </div>
+      <span class="badge ok">● Conectado (tempo real)</span>
+    </header>
+
+    <div class="grid cols-4">
+      <div class="card"><p class="muted">Estações</p><p class="big-number">8</p><p class="muted" style="font-size:12px">7 online · 1 offline</p></div>
+      <div class="card"><p class="muted">Carregando agora</p><p class="big-number">3</p><p class="muted" style="font-size:12px">42,6 kW em uso</p></div>
+      <div class="card"><p class="muted">Consumo hoje</p><p class="big-number">96 kWh</p><p class="muted" style="font-size:12px">12 sessões</p></div>
+      <div class="card"><p class="muted">Alertas ativos</p><p class="big-number" style="color:var(--error)">2</p><a class="muted" style="font-size:12px;text-decoration:underline" href="alertas.html">ver alertas →</a></div>
+    </div>
+
+    <div class="grid cols-2" style="margin-top:14px">
+      <div class="card">
+        <div class="row between"><h2>Status das estações</h2><a class="muted" style="font-size:12px;text-decoration:underline" href="estacoes.html">ver todas →</a></div>
+        <table>
+          <tr><th>Estação</th><th>Status</th><th>Potência</th></tr>
+          <tr><td><a style="text-decoration:underline" href="estacao-detalhe.html">EST-01 · Garagem A</a></td><td><span class="badge info">Carregando</span></td><td>14,2 kW</td></tr>
+          <tr><td>EST-02 · Garagem A</td><td><span class="badge ok">Disponível</span></td><td>—</td></tr>
+          <tr><td>EST-03 · Garagem B</td><td><span class="badge info">Carregando</span></td><td>18,0 kW</td></tr>
+          <tr><td>EST-04 · Garagem B</td><td><span class="badge info">Carregando</span></td><td>10,4 kW</td></tr>
+          <tr><td>EST-05 · Visitantes</td><td><span class="badge error">Falha</span></td><td>—</td></tr>
+          <tr><td>EST-06 · Visitantes</td><td><span class="badge">Offline</span></td><td>—</td></tr>
+        </table>
+      </div>
+
+      <div class="stack">
+        <div class="card">
+          <h2>Consumo — últimos 7 dias</h2>
+          <div class="ph" style="height:150px">[ GRÁFICO DE BARRAS — kWh/dia ]</div>
+        </div>
+        <div class="card">
+          <div class="row between"><h2>Balanceamento de carga</h2><a class="muted" style="font-size:12px;text-decoration:underline" href="balanceamento.html">detalhes →</a></div>
+          <p class="muted" style="font-size:13px;margin-bottom:6px">Limite da instalação: 60 kW · Em uso: 42,6 kW</p>
+          <div style="background:#e8e8e8;border-radius:99px;height:14px;overflow:hidden"><div style="width:71%;height:100%;background:var(--ok)"></div></div>
+          <p class="muted" style="font-size:12px;margin-top:6px">71% da capacidade — distribuição automática ativa</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h2>Sessões recentes</h2>
+      <table>
+        <tr><th>Início</th><th>Usuário</th><th>Unidade</th><th>Estação</th><th>Energia</th><th>Valor</th><th>Status</th></tr>
+        <tr><td>14:02</td><td>Marina Souza</td><td>Apto 302</td><td>EST-01</td><td>8,4 kWh</td><td>R$ 10,92</td><td><span class="badge info">Em andamento</span></td></tr>
+        <tr><td>13:15</td><td>Carlos Lima</td><td>Apto 105</td><td>EST-03</td><td>12,1 kWh</td><td>R$ 15,73</td><td><span class="badge info">Em andamento</span></td></tr>
+        <tr><td>11:40</td><td>João Pereira</td><td>Apto 701</td><td>EST-04</td><td>22,0 kWh</td><td>R$ 28,60</td><td><span class="badge ok">Concluída</span></td></tr>
+        <tr><td>09:18</td><td>Ana Castro</td><td>Apto 204</td><td>EST-02</td><td>15,6 kWh</td><td>R$ 20,28</td><td><span class="badge ok">Concluída</span></td></tr>
+      </table>
+    </div>
+  </main>
+</div>
+</body>
+</html>

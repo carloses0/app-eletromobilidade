@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>QR Code — App Mobile</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>App Mobile</strong> · Leitura de QR Code</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="phone-wrap">
+  <div class="phone">
+    <div class="statusbar"><span>9:41</span><span>▮▮▮ 100%</span></div>
+    <div class="app-header"><a class="back" href="estacao.html">← Cancelar</a><h1>Escanear QR Code</h1><span style="width:44px"></span></div>
+    <div class="app-body flush" style="display:flex;flex-direction:column">
+      <div class="ph" style="flex:1;border-radius:0;border:none;position:relative">
+        [ CÂMERA ]
+        <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:190px;height:190px;border:3px solid #fff;border-radius:14px;box-shadow:0 0 0 2000px rgba(0,0,0,0.25)"></div>
+      </div>
+      <div style="padding:16px;background:var(--surface)">
+        <p style="text-align:center;font-weight:600">Aponte para o QR Code da estação</p>
+        <p class="muted" style="text-align:center;font-size:12px;margin-top:4px">O código fica no corpo do carregador</p>
+        <a class="btn full" href="sessao.html" style="margin-top:14px">Simular leitura → iniciar recarga</a>
+        <p style="text-align:center;margin-top:10px"><a class="muted" style="text-decoration:underline;font-size:13px" href="sessao.html">Digitar código manualmente</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

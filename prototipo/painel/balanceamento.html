@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Balanceamento de Carga — Painel de Gestão</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>Painel de Gestão</strong> · Balanceamento de carga</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="panel">
+  <aside class="sidebar">
+    <div class="logo">[ LOGO ]<span>Condomínio Jardim das Palmeiras</span></div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="estacoes.html">Estações</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="usuarios.html">Usuários</a>
+      <a href="tarifas.html">Tarifas</a>
+      <a class="active" href="balanceamento.html">Balanceamento</a>
+      <a href="relatorios.html">Relatórios</a>
+      <a href="faturamento.html">Faturamento</a>
+      <a href="alertas.html">Alertas</a>
+    </nav>
+    <a class="logout" href="login.html">Sair →</a>
+  </aside>
+
+  <main class="main">
+    <header>
+      <h1>Balanceamento de carga digital</h1>
+      <p class="muted">Distribuição automática da energia disponível entre as estações ativas, em tempo real</p>
+    </header>
+
+    <div class="grid cols-3">
+      <div class="card"><p class="muted">Limite da instalação</p><p class="big-number">60 kW</p><p class="muted" style="font-size:12px">configurado pelo gestor</p></div>
+      <div class="card"><p class="muted">Em uso agora</p><p class="big-number">42,6 kW</p><p class="muted" style="font-size:12px">3 estações carregando</p></div>
+      <div class="card"><p class="muted">Margem disponível</p><p class="big-number" style="color:var(--ok)">17,4 kW</p><p class="muted" style="font-size:12px">redistribuída automaticamente</p></div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <div class="row between">
+        <h2>Distribuição atual por estação</h2>
+        <span class="badge ok">● Balanceamento ativo</span>
+      </div>
+      <table>
+        <tr><th>Estação</th><th>Status</th><th>Potência alocada</th><th>Limite dinâmico</th><th>Distribuição</th></tr>
+        <tr>
+          <td>EST-01 · Garagem A</td><td><span class="badge info">Carregando</span></td><td>14,2 kW</td><td>16 kW</td>
+          <td><div style="background:#e8e8e8;border-radius:99px;height:10px;width:160px;overflow:hidden"><div style="width:71%;height:100%;background:var(--info)"></div></div></td>
+        </tr>
+        <tr>
+          <td>EST-03 · Garagem B</td><td><span class="badge info">Carregando</span></td><td>18,0 kW</td><td>22 kW</td>
+          <td><div style="background:#e8e8e8;border-radius:99px;height:10px;width:160px;overflow:hidden"><div style="width:82%;height:100%;background:var(--info)"></div></div></td>
+        </tr>
+        <tr>
+          <td>EST-04 · Garagem B</td><td><span class="badge info">Carregando</span></td><td>10,4 kW</td><td>11 kW</td>
+          <td><div style="background:#e8e8e8;border-radius:99px;height:10px;width:160px;overflow:hidden"><div style="width:94%;height:100%;background:var(--info)"></div></div></td>
+        </tr>
+        <tr>
+          <td>Demais estações</td><td><span class="badge ok">Disponível</span></td><td>—</td><td>reserva: 17,4 kW</td><td class="muted">alocado ao conectar</td>
+        </tr>
+      </table>
+      <p class="muted" style="font-size:12px;margin-top:10px">Quando um veículo desconecta, a potência liberada é redistribuída em segundos entre as sessões ativas (via OCPP Smart Charging).</p>
+    </div>
+
+    <div class="grid cols-2" style="margin-top:14px">
+      <div class="card">
+        <h2>Configuração do grupo</h2>
+        <div class="field" style="margin-top:10px"><label>Limite total da instalação (kW)</label><input value="60"></div>
+        <div class="field"><label>Estratégia de distribuição</label><select><option>Igualitária entre sessões ativas</option><option>Prioridade por ordem de chegada</option><option>Prioridade por perfil de usuário</option></select></div>
+        <div class="field"><label>Potência mínima por sessão (kW)</label><input value="6"></div>
+        <div class="row" style="justify-content:flex-end"><span class="btn">Salvar configuração</span></div>
+      </div>
+      <div class="card">
+        <h2>Demanda agregada — hoje</h2>
+        <div class="ph" style="height:180px">[ GRÁFICO DE ÁREA — kW ao longo do dia, com linha do limite ]</div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

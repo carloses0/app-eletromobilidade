@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Tarifas — Painel de Gestão</title>
+<link rel="stylesheet" href="../wireframe.css">
+</head>
+<body>
+<div class="proto-bar"><span><strong>Painel de Gestão</strong> · Tarifas</span><a href="../index.html">← Apresentação</a></div>
+
+<div class="panel">
+  <aside class="sidebar">
+    <div class="logo">[ LOGO ]<span>Condomínio Jardim das Palmeiras</span></div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="estacoes.html">Estações</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="usuarios.html">Usuários</a>
+      <a class="active" href="tarifas.html">Tarifas</a>
+      <a href="balanceamento.html">Balanceamento</a>
+      <a href="relatorios.html">Relatórios</a>
+      <a href="faturamento.html">Faturamento</a>
+      <a href="alertas.html">Alertas</a>
+    </nav>
+    <a class="logout" href="login.html">Sair →</a>
+  </aside>
+
+  <main class="main">
+    <header class="row between">
+      <div>
+        <h1>Tarifas</h1>
+        <p class="muted">Regras de cobrança aplicadas às estações — por kWh ou por tempo</p>
+      </div>
+      <span class="btn">+ Nova tarifa</span>
+    </header>
+
+    <div class="card">
+      <table>
+        <tr><th>Nome</th><th>Tipo</th><th>Valor</th><th>Estações vinculadas</th><th>Status</th><th></th></tr>
+        <tr><td>Padrão (moradores)</td><td>Por energia</td><td>R$ 1,30 / kWh</td><td>6</td><td><span class="badge ok">Ativa</span></td><td><a class="muted" style="text-decoration:underline" href="#">editar</a></td></tr>
+        <tr><td>Visitantes</td><td>Por energia</td><td>R$ 2,00 / kWh</td><td>2</td><td><span class="badge ok">Ativa</span></td><td><a class="muted" style="text-decoration:underline" href="#">editar</a></td></tr>
+        <tr><td>Por tempo (eventos)</td><td>Por tempo</td><td>R$ 15,00 / hora</td><td>0</td><td><span class="badge">Inativa</span></td><td><a class="muted" style="text-decoration:underline" href="#">editar</a></td></tr>
+      </table>
+    </div>
+
+    <div class="card" style="margin-top:14px;max-width:720px">
+      <h2>Nova tarifa</h2>
+      <div class="grid cols-2" style="margin-top:10px">
+        <div class="field"><label>Nome da tarifa</label><input placeholder="Ex.: Horário de pico"></div>
+        <div class="field"><label>Tipo de cobrança</label><select><option>Por energia (R$/kWh)</option><option>Por tempo (R$/hora)</option></select></div>
+        <div class="field"><label>Valor</label><input placeholder="R$ 0,00"></div>
+        <div class="field"><label>Taxa de conexão (opcional)</label><input placeholder="R$ 0,00"></div>
+      </div>
+      <div class="field"><label>Estações vinculadas</label><select multiple size="4"><option>EST-01 · Garagem A</option><option>EST-02 · Garagem A</option><option>EST-03 · Garagem B</option><option>EST-05 · Visitantes</option></select></div>
+      <div class="row" style="justify-content:flex-end"><span class="btn secondary">Cancelar</span><span class="btn">Salvar tarifa</span></div>
+      <p class="muted" style="font-size:12px;margin-top:8px">Valores e regras definitivas de cobrança serão validados com o cliente antes da Fase 05 (premissa do planejamento).</p>
+    </div>
+  </main>
+</div>
+</body>
+</html>

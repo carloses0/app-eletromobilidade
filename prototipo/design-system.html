@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design System — Plataforma de Eletromobilidade</title>
+<link rel="stylesheet" href="design-system.css">
+</head>
+<body>
+
+<div class="ds-bar">
+  <span><strong>Design System</strong> · Plataforma de Eletromobilidade</span>
+  <span>
+    <a href="index.html">← Voltar ao protótipo</a>
+    &nbsp;·&nbsp;
+    <button class="theme-toggle" id="themeToggle" type="button">🌙 Dark mode</button>
+  </span>
+</div>
+
+<div class="ds-wrap">
+
+  <div class="ds-hero">
+    <h1>Design System</h1>
+    <p>Tokens, componentes e linguagem visual compartilhados entre o painel web (Next.js + shadcn/ui) e o app mobile (Expo + NativeWind). Baseado em Tailwind CSS com pacote de tokens em <code>packages/design-tokens/</code>.</p>
+  </div>
+
+  <nav class="ds-nav">
+    <a href="#cores">Cores</a>
+    <a href="#status">Status</a>
+    <a href="#tipografia">Tipografia</a>
+    <a href="#espacamento">Espaçamento</a>
+    <a href="#forma">Forma</a>
+    <a href="#componentes">Componentes</a>
+    <a href="#layouts">Layouts</a>
+  </nav>
+
+  <!-- CORES -->
+  <section class="ds-section" id="cores">
+    <h2>Paleta de cores</h2>
+    <p class="desc">Emerald como cor de marca; slate para neutros. Tokens semânticos compatíveis com shadcn/ui.</p>
+
+    <h3 style="font-size:14px;font-weight:600;margin-bottom:12px">Primária — Emerald</h3>
+    <div class="swatch-grid" style="margin-bottom:24px">
+      <div class="swatch"><div class="swatch-color" style="background:#ecfdf5"></div><div class="swatch-info"><div class="name">emerald-50</div><div class="hex">#ecfdf5</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#d1fae5"></div><div class="swatch-info"><div class="name">emerald-100</div><div class="hex">#d1fae5</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#10b981"></div><div class="swatch-info"><div class="name">emerald-500</div><div class="hex">#10b981</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#059669"></div><div class="swatch-info"><div class="name">emerald-600 ★</div><div class="hex">#059669</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#047857"></div><div class="swatch-info"><div class="name">emerald-700</div><div class="hex">#047857</div></div></div>
+    </div>
+
+    <h3 style="font-size:14px;font-weight:600;margin-bottom:12px">Neutros — Slate</h3>
+    <div class="swatch-grid" style="margin-bottom:24px">
+      <div class="swatch"><div class="swatch-color" style="background:#f8fafc"></div><div class="swatch-info"><div class="name">slate-50</div><div class="hex">#f8fafc</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#f1f5f9"></div><div class="swatch-info"><div class="name">slate-100</div><div class="hex">#f1f5f9</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#e2e8f0"></div><div class="swatch-info"><div class="name">slate-200</div><div class="hex">#e2e8f0</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#64748b"></div><div class="swatch-info"><div class="name">slate-500</div><div class="hex">#64748b</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#0f172a"></div><div class="swatch-info"><div class="name">slate-900</div><div class="hex">#0f172a</div></div></div>
+    </div>
+
+    <h3 style="font-size:14px;font-weight:600;margin-bottom:12px">Semânticos (tema atual)</h3>
+    <div class="swatch-grid">
+      <div class="swatch"><div class="swatch-color" style="background:hsl(var(--background))"></div><div class="swatch-info"><div class="name">background</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:hsl(var(--foreground))"></div><div class="swatch-info"><div class="name">foreground</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:hsl(var(--primary))"></div><div class="swatch-info"><div class="name">primary</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:hsl(var(--secondary))"></div><div class="swatch-info"><div class="name">secondary</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:hsl(var(--muted))"></div><div class="swatch-info"><div class="name">muted</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:hsl(var(--accent))"></div><div class="swatch-info"><div class="name">accent</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:hsl(var(--destructive))"></div><div class="swatch-info"><div class="name">destructive</div></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:hsl(var(--border));border-bottom:1px solid #ccc"></div><div class="swatch-info"><div class="name">border</div></div></div>
+    </div>
+  </section>
+
+  <!-- STATUS -->
+  <section class="ds-section" id="status">
+    <h2>Status de estação e sessão</h2>
+    <p class="desc">Semântica herdada dos wireframes da Fase 01. Cores reservadas — nunca usar para decoração.</p>
+    <div class="comp-row">
+      <span class="badge badge-available">Disponível</span>
+      <span class="badge badge-charging">Carregando</span>
+      <span class="badge badge-offline">Offline</span>
+      <span class="badge badge-failure">Falha</span>
+      <span class="badge badge-warning">Atenção</span>
+    </div>
+  </section>
+
+  <!-- TIPOGRAFIA -->
+  <section class="ds-section" id="tipografia">
+    <h2>Tipografia</h2>
+    <p class="desc">Inter (variable font) — moderna, legível, amplamente suportada.</p>
+    <div class="type-samples">
+      <div class="type-row"><span class="type-meta">4xl / 36px</span><span class="type-4xl">Gestão de recarga</span></div>
+      <div class="type-row"><span class="type-meta">3xl / 30px</span><span class="type-3xl">1.247 kWh</span></div>
+      <div class="type-row"><span class="type-meta">2xl / 24px</span><span class="type-2xl">Dashboard</span></div>
+      <div class="type-row"><span class="type-meta">xl / 20px</span><span class="type-xl">Estações cadastradas</span></div>
+      <div class="type-row"><span class="type-meta">lg / 18px</span><span class="type-lg">Condomínio Solar — Bloco A</span></div>
+      <div class="type-row"><span class="type-meta">base / 16px</span><span class="type-base">Sessão de recarga iniciada com sucesso. Acompanhe o progresso em tempo real.</span></div>
+      <div class="type-row"><span class="type-meta">sm / 14px</span><span class="type-sm">Conector Tipo 2 · 22 kW · R$ 0,89/kWh</span></div>
+      <div class="type-row"><span class="type-meta">xs / 12px</span><span class="type-xs">Última atualização há 2 minutos · OCPP 1.6J</span></div>
+    </div>
+  </section>
+
+  <!-- ESPAÇAMENTO -->
+  <section class="ds-section" id="espacamento">
+    <h2>Espaçamento</h2>
+    <p class="desc">Escala baseada em múltiplos de 4px (padrão Tailwind).</p>
+    <div class="space-row"><span class="space-label">4px</span><div class="space-bar" style="width:4px"></div></div>
+    <div class="space-row"><span class="space-label">8px</span><div class="space-bar" style="width:8px"></div></div>
+    <div class="space-row"><span class="space-label">12px</span><div class="space-bar" style="width:12px"></div></div>
+    <div class="space-row"><span class="space-label">16px</span><div class="space-bar" style="width:16px"></div></div>
+    <div class="space-row"><span class="space-label">24px</span><div class="space-bar" style="width:24px"></div></div>
+    <div class="space-row"><span class="space-label">32px</span><div class="space-bar" style="width:32px"></div></div>
+    <div class="space-row"><span class="space-label">48px</span><div class="space-bar" style="width:48px"></div></div>
+  </section>
+
+  <!-- FORMA -->
+  <section class="ds-section" id="forma">
+    <h2>Forma — radius e sombras</h2>
+    <p class="desc">Cantos arredondados (12px padrão) e sombras suaves. Preferir bordas a sombras pesadas.</p>
+
+    <h3 style="font-size:14px;font-weight:600;margin:16px 0 12px">Border radius</h3>
+    <div class="radius-row">
+      <div class="radius-box" style="border-radius:4px">sm<br>4px</div>
+      <div class="radius-box" style="border-radius:8px">md<br>8px</div>
+      <div class="radius-box" style="border-radius:12px">lg<br>12px</div>
+      <div class="radius-box" style="border-radius:16px">xl<br>16px</div>
+      <div class="radius-box" style="border-radius:9999px">full</div>
+    </div>
+
+    <h3 style="font-size:14px;font-weight:600;margin:24px 0 12px">Sombras</h3>
+    <div class="shadow-row">
+      <div class="shadow-box shadow-xs">xs</div>
+      <div class="shadow-box shadow-sm">sm</div>
+      <div class="shadow-box shadow-md">md</div>
+      <div class="shadow-box shadow-lg">lg</div>
+    </div>
+  </section>
+
+  <!-- COMPONENTES -->
+  <section class="ds-section" id="componentes">
+    <h2>Componentes</h2>
+    <p class="desc">Componentes base mapeados dos wireframes. No MVP, web usa shadcn/ui; mobile espelha as mesmas variantes.</p>
+
+    <div class="comp-grid">
+
+      <div class="comp-card">
+        <h3>Buttons</h3>
+        <div class="comp-stack">
+          <div class="comp-row">
+            <button class="btn btn-primary" type="button">Primário</button>
+            <button class="btn btn-secondary" type="button">Secundário</button>
+            <button class="btn btn-outline" type="button">Outline</button>
+          </div>
+          <div class="comp-row">
+            <button class="btn btn-ghost" type="button">Ghost</button>
+            <button class="btn btn-destructive" type="button">Destrutivo</button>
+          </div>
+          <div class="comp-row">
+            <button class="btn btn-primary btn-sm" type="button">Small</button>
+            <button class="btn btn-primary" type="button">Default</button>
+            <button class="btn btn-primary btn-lg" type="button">Large</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="comp-card">
+        <h3>Card + KPI</h3>
+        <div class="demo-card">
+          <h4>Consumo do mês</h4>
+          <p>Condomínio Solar — todas as estações</p>
+          <div class="demo-kpi">3.842 kWh</div>
+        </div>
+      </div>
+
+      <div class="comp-card">
+        <h3>Form fields</h3>
+        <div class="comp-stack">
+          <div class="field">
+            <label for="estacao">Nome da estação</label>
+            <input id="estacao" type="text" placeholder="Ex: Garagem Bloco A" value="EV-01 Garagem">
+          </div>
+          <div class="field">
+            <label for="potencia">Potência máxima (kW)</label>
+            <select id="potencia"><option>7,4 kW</option><option selected>22 kW</option><option>43 kW</option></select>
+          </div>
+        </div>
+      </div>
+
+      <div class="comp-card" style="grid-column:1/-1">
+        <h3>Table</h3>
+        <table class="demo-table">
+          <thead>
+            <tr><th>Estação</th><th>Conector</th><th>Potência</th><th>Status</th><th>Última sessão</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>EV-01 Garagem</td><td>Tipo 2</td><td>22 kW</td>
+              <td><span class="badge badge-charging">Carregando</span></td>
+              <td>Hoje, 14:32</td>
+            </tr>
+            <tr>
+              <td>EV-02 Visitantes</td><td>Tipo 2</td><td>7,4 kW</td>
+              <td><span class="badge badge-available">Disponível</span></td>
+              <td>Ontem, 19:15</td>
+            </tr>
+            <tr>
+              <td>EV-03 Subsolo</td><td>CCS2</td><td>43 kW</td>
+              <td><span class="badge badge-offline">Offline</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>EV-04 Bloco B</td><td>Tipo 2</td><td>22 kW</td>
+              <td><span class="badge badge-failure">Falha</span></td>
+              <td>05/07, 08:00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LAYOUTS -->
+  <section class="ds-section" id="layouts">
+    <h2>Layouts de referência</h2>
+    <p class="desc">Estruturas herdadas dos wireframes — sidebar 240px (painel) e tab bar (app mobile).</p>
+
+    <h3 style="font-size:14px;font-weight:600;margin-bottom:12px">Painel — Sidebar</h3>
+    <div class="sidebar-preview" style="margin-bottom:32px">
+      <div class="sidebar-demo">
+        <div class="logo">⚡ EletroMob<span>Painel de gestão</span></div>
+        <nav>
+          <a href="#" class="active">Dashboard</a>
+          <a href="#">Estações</a>
+          <a href="#">Clientes</a>
+          <a href="#">Tarifas</a>
+          <a href="#">Relatórios</a>
+          <a href="#">Alertas</a>
+        </nav>
+      </div>
+      <div class="sidebar-content">
+        <h4 style="font-size:18px;font-weight:600;margin-bottom:4px">Dashboard</h4>
+        <p style="color:hsl(var(--muted-foreground));font-size:13px;margin-bottom:16px">Visão em tempo real das estações</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div class="demo-card"><h4 style="font-size:13px">Estações ativas</h4><div class="demo-kpi" style="font-size:24px">12</div></div>
+          <div class="demo-card"><h4 style="font-size:13px">Sessões agora</h4><div class="demo-kpi" style="font-size:24px">3</div></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-size:14px;font-weight:600;margin-bottom:12px">App — Tab bar</h3>
+    <div class="tabbar-preview">
+      <a href="#" class="active"><span class="ico">🗺</span>Mapa</a>
+      <a href="#"><span class="ico">📋</span>Histórico</a>
+      <a href="#"><span class="ico">🔔</span>Notificações</a>
+      <a href="#"><span class="ico">👤</span>Perfil</a>
+    </div>
+  </section>
+
+  <p style="color:hsl(var(--muted-foreground));font-size:12px;margin-top:48px">
+    Documentação completa: <code>docs/design-system.md</code> · Tokens: <code>packages/design-tokens/</code> · Stack: Tailwind CSS + shadcn/ui (web) + NativeWind (mobile)
+  </p>
+
+</div>
+
+<script>
+document.getElementById('themeToggle').addEventListener('click', function () {
+  document.documentElement.classList.toggle('dark');
+  var isDark = document.documentElement.classList.contains('dark');
+  this.textContent = isDark ? '☀️ Light mode' : '🌙 Dark mode';
+});
+</script>
+
+</body>
+</html>

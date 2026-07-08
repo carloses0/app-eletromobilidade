@@ -7,7 +7,13 @@
 <link rel="stylesheet" href="wireframe.css">
 </head>
 <body>
-<div class="proto-bar"><span><strong>Protótipo Visual — Fase 01</strong> · Wireframes navegáveis para validação</span><span>Quinzena 1</span></div>
+<div class="proto-bar">
+  <span><strong>Protótipo Visual</strong> · Design system aplicado</span>
+  <span>
+    <a href="design-system.html">Design System</a>
+    &nbsp;·&nbsp; Quinzena 1
+  </span>
+</div>
 
 <div class="landing">
   <h1>Plataforma de Eletromobilidade</h1>
@@ -15,13 +21,14 @@
 
   <div class="card" style="margin-top:22px">
     <h2>Sobre este protótipo</h2>
-    <p style="margin-top:8px">Estes wireframes representam a estrutura e o fluxo de navegação de todas as telas dos dois módulos do produto. O objetivo é validar <strong>conteúdo, organização e fluxos</strong> — a identidade visual final (cores, marca, tipografia) será definida nas fases de desenvolvimento.</p>
+    <p style="margin-top:8px">Protótipos navegáveis com o <strong>design system</strong> aplicado — cores, tipografia (Inter), componentes e semântica de status. O objetivo é validar <strong>conteúdo, organização, fluxos e identidade visual</strong> antes do desenvolvimento dos MVPs.</p>
     <p class="muted" style="margin-top:8px">Clique em um módulo abaixo para navegar pelas telas como o usuário final navegaria.</p>
+    <a class="ds-link" href="design-system.html">Ver documentação visual do Design System →</a>
   </div>
 
   <div class="modules">
     <a class="module-card" href="painel/login.html">
-      <span class="badge">Módulo 1</span>
+      <span class="badge ok">Módulo 1</span>
       <h2 style="margin-top:10px">Painel de Gestão</h2>
       <p class="muted">Software de gestão — visão da empresa (gestor / admin)</p>
       <ul>
@@ -35,7 +42,7 @@
     </a>
 
     <a class="module-card" href="app/onboarding.html">
-      <span class="badge">Módulo 2</span>
+      <span class="badge info">Módulo 2</span>
       <h2 style="margin-top:10px">App Mobile</h2>
       <p class="muted">Visão do motorista (iOS e Android)</p>
       <ul>
@@ -49,7 +56,7 @@
     </a>
   </div>
 
-  <p class="muted" style="margin-top:28px;font-size:12px">Dados exibidos são fictícios (caso-guia: condomínio residencial). Documentos de referência: planejamento v2 · spec 001.</p>
+  <p class="muted" style="margin-top:28px;font-size:12px">Dados exibidos são fictícios (caso-guia: condomínio residencial). Documentos: <code>docs/design-system.md</code> · <code>packages/design-tokens/</code></p>
 </div>
 </body>
 </html>

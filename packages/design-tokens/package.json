@@ -1,0 +1,15 @@
+{
+  "name": "@eletromobilidade/design-tokens",
+  "version": "1.0.0",
+  "description": "Design tokens compartilhados — Plataforma de Eletromobilidade",
+  "main": "tailwind.preset.js",
+  "files": [
+    "tokens.json",
+    "tailwind.preset.js",
+    "css/variables.css",
+    "README.md"
+  ],
+  "keywords": ["design-tokens", "tailwind", "eletromobilidade"],
+  "license": "UNLICENSED",
+  "private": true
+}

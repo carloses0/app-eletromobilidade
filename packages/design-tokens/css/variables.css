@@ -1,0 +1,103 @@
+/**
+ * CSS Custom Properties — Eletromobilidade Design System
+ * Formato compatível com shadcn/ui (valores HSL sem unidade).
+ * Importar no globals.css do painel Next.js.
+ */
+
+:root {
+  /* Forma */
+  --radius: 12px;
+
+  /* Semânticos — light mode */
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  --primary: 161 94% 30%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 40% 96%;
+  --secondary-foreground: 215 25% 27%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  --accent: 152 81% 96%;
+  --accent-foreground: 163 94% 24%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 160 84% 39%;
+
+  /* Sidebar (painel) */
+  --sidebar: 222 47% 11%;
+  --sidebar-foreground: 215 20% 80%;
+  --sidebar-accent: 215 28% 17%;
+  --sidebar-accent-foreground: 210 40% 98%;
+  --sidebar-border: 215 25% 27%;
+  --sidebar-primary: 160 84% 39%;
+  --sidebar-primary-foreground: 0 0% 100%;
+
+  /* Status de estação/sessão — light */
+  --status-available: 161 94% 30%;
+  --status-available-bg: 152 81% 96%;
+  --status-available-border: 158 64% 67%;
+  --status-charging: 221 83% 53%;
+  --status-charging-bg: 214 100% 97%;
+  --status-charging-border: 213 94% 78%;
+  --status-offline: 215 16% 47%;
+  --status-offline-bg: 210 40% 96%;
+  --status-offline-border: 214 32% 84%;
+  --status-failure: 0 72% 51%;
+  --status-failure-bg: 0 86% 97%;
+  --status-failure-border: 0 93% 82%;
+  --status-warning: 32 95% 44%;
+  --status-warning-bg: 48 100% 96%;
+  --status-warning-border: 45 97% 65%;
+}
+
+.dark {
+  --background: 222 47% 11%;
+  --foreground: 210 40% 98%;
+  --card: 215 28% 17%;
+  --card-foreground: 210 40% 98%;
+  --popover: 215 28% 17%;
+  --popover-foreground: 210 40% 98%;
+  --primary: 160 84% 39%;
+  --primary-foreground: 166 91% 9%;
+  --secondary: 215 25% 27%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 215 25% 27%;
+  --muted-foreground: 215 20% 65%;
+  --accent: 166 91% 9%;
+  --accent-foreground: 149 80% 90%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 215 25% 27%;
+  --input: 215 25% 27%;
+  --ring: 158 64% 52%;
+
+  --sidebar: 229 84% 5%;
+  --sidebar-foreground: 215 20% 80%;
+  --sidebar-accent: 215 28% 17%;
+  --sidebar-accent-foreground: 210 40% 98%;
+  --sidebar-border: 215 25% 27%;
+  --sidebar-primary: 160 84% 39%;
+  --sidebar-primary-foreground: 166 91% 9%;
+
+  --status-available: 158 64% 52%;
+  --status-available-bg: 166 91% 9%;
+  --status-available-border: 163 94% 24%;
+  --status-charging: 213 94% 68%;
+  --status-charging-bg: 217 55% 24%;
+  --status-charging-border: 224 76% 48%;
+  --status-offline: 215 20% 65%;
+  --status-offline-bg: 215 25% 27%;
+  --status-offline-border: 215 16% 47%;
+  --status-failure: 0 91% 71%;
+  --status-failure-bg: 0 63% 15%;
+  --status-failure-border: 0 70% 35%;
+  --status-warning: 43 96% 56%;
+  --status-warning-bg: 21 92% 14%;
+  --status-warning-border: 32 95% 44%;
+}
